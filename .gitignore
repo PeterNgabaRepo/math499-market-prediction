@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environments
+.env
+.venv/
+venv/
+
+# Generated notebook/runtime output
+outputs/
+data/
+*.csv
+*.pkl
+*.pickle
+
+# System files
+.DS_Store
